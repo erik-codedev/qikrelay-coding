@@ -4,6 +4,8 @@ Claude Code skill for building QikRelay with the Archon workflows, one folder pe
 
 | Skill | What it does |
 |---|---|
-| `qikrelay-coding` | Run a QikRelay phase from task list to merge: standing rules, when to ask the owner, and the repeated pauses and their fixes |
+| `qikrelay-coding` | Write QikRelay code without blocked commands or retyped boilerplate: run one test, search library source, guard rules |
 
 Install: `cp -R qikrelay-coding ~/.claude/skills/`.
+
+Tests: `uv run --with pytest pytest -q -p no:cacheprovider tests/qikrelay-coding`
